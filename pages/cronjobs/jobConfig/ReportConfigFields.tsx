@@ -1,13 +1,13 @@
 import { useId } from 'react';
 import { Plus, X } from 'lucide-react';
-import { BusinessUnitMultiSelect } from '../../../components/BusinessUnitMultiSelect';
+import { BusinessUnitMultiSelect } from '../../../../../components/BusinessUnitMultiSelect';
 import { ReportTemplatePicker } from '../../../components/ReportTemplatePicker';
-import { Button } from '../../../components/ui/button';
-import { Input } from '../../../components/ui/input';
-import { Label } from '../../../components/ui/label';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../../../components/ui/select';
-import { useI18n } from '../../../hooks/useI18n';
-import type { ReportJobConfig } from '../../../types';
+import { Button } from '../../../../../components/ui/button';
+import { Input } from '../../../../../components/ui/input';
+import { Label } from '../../../../../components/ui/label';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../../../../../components/ui/select';
+import { useI18n } from '../../../../../hooks/useI18n';
+import type { ReportJobConfig } from '../../../../../types';
 import UserIdsField from './UserIdsField';
 import type { JobConfigFieldsProps } from './index';
 

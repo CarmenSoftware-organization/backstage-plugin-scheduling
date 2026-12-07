@@ -1,8 +1,8 @@
-import { Input } from '../../../components/ui/input';
-import { Label } from '../../../components/ui/label';
-import { Textarea } from '../../../components/ui/textarea';
-import { useI18n } from '../../../hooks/useI18n';
-import type { NotificationJobConfig } from '../../../types';
+import { Input } from '../../../../../components/ui/input';
+import { Label } from '../../../../../components/ui/label';
+import { Textarea } from '../../../../../components/ui/textarea';
+import { useI18n } from '../../../../../hooks/useI18n';
+import type { NotificationJobConfig } from '../../../../../types';
 import UserIdsField from './UserIdsField';
 import type { JobConfigFieldsProps } from './index';
 

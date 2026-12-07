@@ -7,7 +7,7 @@ import type {
   DashboardRefreshJobConfig,
   NotificationJobConfig,
   ReportJobConfig,
-} from '../../../types';
+} from '../../../../../types';
 import ReportConfigFields from './ReportConfigFields';
 import NotificationConfigFields from './NotificationConfigFields';
 import CleanupConfigFields from './CleanupConfigFields';

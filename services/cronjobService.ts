@@ -1,6 +1,6 @@
-import api from './api';
-import { buildQuery } from '../utils/buildQuery';
-import type { CronJob, CronJobsResponse, CronJobWriteInput, PaginateParams } from '../types';
+import api from '../../../services/api';
+import { buildQuery } from '../../../utils/buildQuery';
+import type { CronJob, CronJobsResponse, CronJobWriteInput, PaginateParams } from '../../../types';
 
 // ตรงกับ SEARCHABLE ฝั่ง gateway (platform_cronjobs.service.ts)
 // คีย์บนสาย wire เป็นตัวเล็กล้วนเสมอ — เขียน camelCase แล้วคำค้นหายเงียบ

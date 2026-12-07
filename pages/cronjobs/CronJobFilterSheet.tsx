@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react';
-import { Button } from '../../components/ui/button';
-import { Label } from '../../components/ui/label';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../../components/ui/select';
-import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '../../components/ui/sheet';
-import { useI18n } from '../../hooks/useI18n';
-import type { CronJobType } from '../../types';
-import type { TKey } from '../../i18n/types';
+import { Button } from '../../../../components/ui/button';
+import { Label } from '../../../../components/ui/label';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../../../../components/ui/select';
+import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '../../../../components/ui/sheet';
+import { useI18n } from '../../../../hooks/useI18n';
+import type { CronJobType } from '../../../../types';
+import type { TKey } from '../../../../i18n/types';
 
 // Kept as a page-local list rather than a shared export — CronJobEdit.tsx already
 // duplicates the same six values locally (its job_type Select), so this matches the

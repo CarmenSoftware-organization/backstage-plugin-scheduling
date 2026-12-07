@@ -1,7 +1,7 @@
-import { Input } from '../../../components/ui/input';
-import { Label } from '../../../components/ui/label';
-import { useI18n } from '../../../hooks/useI18n';
-import type { ActivityRollupJobConfig } from '../../../types';
+import { Input } from '../../../../../components/ui/input';
+import { Label } from '../../../../../components/ui/label';
+import { useI18n } from '../../../../../hooks/useI18n';
+import type { ActivityRollupJobConfig } from '../../../../../types';
 import type { JobConfigFieldsProps } from './index';
 
 export default function ActivityRollupConfigFields({

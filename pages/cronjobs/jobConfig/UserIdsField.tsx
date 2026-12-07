@@ -1,9 +1,9 @@
 import { useState } from 'react';
-import { UserMultiSelect } from '../../../components/UserMultiSelect';
-import { displayName } from '../../../hooks/useUserSearch';
-import { hydrateByKeys, useHydratedOptions } from '../../../hooks/useHydratedOptions';
-import userService from '../../../services/userService';
-import type { User, UserOption } from '../../../types';
+import { UserMultiSelect } from '../../../../../components/UserMultiSelect';
+import { displayName } from '../../../../../hooks/useUserSearch';
+import { hydrateByKeys, useHydratedOptions } from '../../../../../hooks/useHydratedOptions';
+import userService from '../../../../../services/userService';
+import type { User, UserOption } from '../../../../../types';
 
 interface UserIdsFieldProps {
   value: string[];

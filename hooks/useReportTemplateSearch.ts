@@ -1,5 +1,5 @@
-import { usePagedSearch, type PagedPage, type PagedSearchResult } from './usePagedSearch';
-import reportTemplateService, { type ReportTemplate } from '../services/reportTemplateService';
+import { usePagedSearch, type PagedPage, type PagedSearchResult } from '../../../hooks/usePagedSearch';
+import reportTemplateService, { type ReportTemplate } from '../../../services/reportTemplateService';
 
 export interface ReportTemplateOption {
   id: string;
