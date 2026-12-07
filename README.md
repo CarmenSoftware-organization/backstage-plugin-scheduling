@@ -1,4 +1,4 @@
-# backstage-plugin-scheduling
+# carmen-backstage-plugin-scheduling
 
 Scheduling plugin for [Carmen Blue Backstage](https://github.com/CarmenSoftware-organization/carmen-backstage).
 
@@ -8,7 +8,7 @@ registers `plugin.ts` in `src/plugins/registry.ts`.
 ## Install in the host
 
 ```bash
-git submodule add https://github.com/CarmenSoftware-organization/backstage-plugin-scheduling.git src/plugins/scheduling
+git submodule add https://github.com/CarmenSoftware-organization/carmen-backstage-plugin-scheduling.git src/plugins/scheduling
 ```
 
 The mount path must be exactly `src/plugins/scheduling`: the plugin imports core
