@@ -1,6 +1,11 @@
-import api from '../../../services/api';
-import { buildQuery } from '../../../utils/buildQuery';
-import type { CronJob, CronJobsResponse, CronJobWriteInput, PaginateParams } from '../../../types';
+import { api } from '@carmen/backstage-plugin-sdk/api';
+import { buildQuery } from '@carmen/backstage-plugin-sdk/utils';
+import type {
+  CronJob,
+  CronJobsResponse,
+  CronJobWriteInput,
+  PaginateParams,
+} from '@carmen/backstage-plugin-sdk/types';
 
 // ตรงกับ SEARCHABLE ฝั่ง gateway (platform_cronjobs.service.ts)
 // คีย์บนสาย wire เป็นตัวเล็กล้วนเสมอ — เขียน camelCase แล้วคำค้นหายเงียบ

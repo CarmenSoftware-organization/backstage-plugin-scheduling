@@ -1,34 +1,39 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import Layout from '../../../../components/Layout';
-import { PageHeader } from '../../../../components/PageHeader';
-import { Button } from '../../../../components/ui/button';
-import { Badge } from '../../../../components/ui/badge';
-import { Card, CardContent, CardHeader } from '../../../../components/ui/card';
-import { DataTable } from '../../../../components/ui/data-table';
-import { TableSkeleton } from '../../../../components/TableSkeleton';
-import { EmptyState } from '../../../../components/EmptyState';
-import { FetchErrorState } from '../../../../components/FetchErrorState';
-import { SearchInput } from '../../../../components/SearchInput';
-import { ConfirmDialog } from '../../../../components/ui/confirm-dialog';
-import { DevDebugSheet } from '../../../../components/ui/dev-debug-sheet';
-import Can from '../../../../components/Can';
-import { useGlobalShortcuts } from '../../../../components/KeyboardShortcuts';
+import {
+  Layout,
+  PageHeader,
+  Button,
+  Badge,
+  Card,
+  CardContent,
+  CardHeader,
+  DataTable,
+  TableSkeleton,
+  EmptyState,
+  FetchErrorState,
+  SearchInput,
+  ConfirmDialog,
+  DevDebugSheet,
+  Can,
+  useGlobalShortcuts,
+} from '@carmen/backstage-plugin-sdk/ui';
+import { useDebouncedValue, useI18n, useAuth } from '@carmen/backstage-plugin-sdk/hooks';
+import {
+  getErrorDetail,
+  generateCSV,
+  downloadCSV,
+  relativeTime,
+  readStoredPerpage,
+} from '@carmen/backstage-plugin-sdk/utils';
+import type { TKey } from '@carmen/backstage-plugin-sdk/i18n';
+import type { CronJob, CronJobType } from '@carmen/backstage-plugin-sdk/types';
 import CronJobFilterSheet from './CronJobFilterSheet';
 import { AlertTriangle, Clock, Download, Filter, Pause, Pencil, Play, Plus, Trash2, Zap } from 'lucide-react';
 import { toast } from 'sonner';
 import cronjobService from '../../services/cronjobService';
-import { getErrorDetail } from '../../../../utils/errorParser';
-import { generateCSV, downloadCSV } from '../../../../utils/csvExport';
 import { describeCron } from '../../utils/cronExpression';
-import { relativeTime } from '../../../../utils/relativeTime';
-import { useDebouncedValue } from '../../../../hooks/useDebouncedValue';
-import { useI18n } from '../../../../hooks/useI18n';
-import { useAuth } from '../../../../context/AuthContext';
-import type { CronJob, CronJobType } from '../../../../types';
 import type { ColumnDef } from '@tanstack/react-table';
-import type { TKey } from '../../../../i18n/types';
-import { readStoredPerpage } from '../../../../utils/pageRange';
 
 // No date library in this repo (see CLAUDE.md · DateTime) — copied from the shared shape
 // (ActivityEventManagement.tsx / AuditMeta.tsx, 21+ call sites) rather than hand-rolled here.
