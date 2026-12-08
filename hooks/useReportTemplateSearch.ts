@@ -1,5 +1,9 @@
-import { usePagedSearch, type PagedPage, type PagedSearchResult } from '../../../hooks/usePagedSearch';
-import reportTemplateService, { type ReportTemplate } from '../../../services/reportTemplateService';
+import {
+  usePagedSearch,
+  type PagedPage,
+  type PagedSearchResult,
+} from '@carmen/backstage-plugin-sdk/hooks';
+import { reportTemplateService, type ReportTemplate } from '@carmen/backstage-plugin-sdk/api';
 
 export interface ReportTemplateOption {
   id: string;

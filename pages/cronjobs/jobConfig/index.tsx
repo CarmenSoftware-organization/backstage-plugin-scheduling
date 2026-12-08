@@ -7,7 +7,7 @@ import type {
   DashboardRefreshJobConfig,
   NotificationJobConfig,
   ReportJobConfig,
-} from '../../../../../types';
+} from '@carmen/backstage-plugin-sdk/types';
 import ReportConfigFields from './ReportConfigFields';
 import NotificationConfigFields from './NotificationConfigFields';
 import CleanupConfigFields from './CleanupConfigFields';

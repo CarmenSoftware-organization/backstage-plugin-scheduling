@@ -1,34 +1,46 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
-import { useGlobalShortcuts } from '../../../../components/KeyboardShortcuts';
+import {
+  useGlobalShortcuts,
+  Layout,
+  PageHeader,
+  AuditMeta,
+  Button,
+  Input,
+  Label,
+  Textarea,
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+  Skeleton,
+  DevDebugSheet,
+  EmptyState,
+  Can,
+} from '@carmen/backstage-plugin-sdk/ui';
+import { useUnsavedChanges, useI18n, useAuth } from '@carmen/backstage-plugin-sdk/hooks';
+import {
+  parseApiError,
+  isNotFoundError,
+  validateField,
+  getDocVersion,
+  isVersionConflict,
+  notifyVersionConflict,
+  normalizeAudit,
+} from '@carmen/backstage-plugin-sdk/utils';
+import type { TKey } from '@carmen/backstage-plugin-sdk/i18n';
+import type { CronJob, CronJobType, CronJobWriteInput } from '@carmen/backstage-plugin-sdk/types';
 import { useParams, useNavigate } from 'react-router-dom';
-import Layout from '../../../../components/Layout';
-import { PageHeader } from '../../../../components/PageHeader';
-import { AuditMeta } from '../../../../components/AuditMeta';
 import cronjobService from '../../services/cronjobService';
-import { Button } from '../../../../components/ui/button';
-import { Input } from '../../../../components/ui/input';
-import { Label } from '../../../../components/ui/label';
-import { Textarea } from '../../../../components/ui/textarea';
-import { Card, CardContent, CardHeader, CardTitle } from '../../../../components/ui/card';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../../../../components/ui/select';
-import { Skeleton } from '../../../../components/ui/skeleton';
-import { DevDebugSheet } from '../../../../components/ui/dev-debug-sheet';
-import { EmptyState } from '../../../../components/EmptyState';
-import Can from '../../../../components/Can';
 import CronScheduleField from './CronScheduleField';
 import JobConfigFields from './jobConfig';
 import { Save, X, Loader2, SearchX, AlertTriangle } from 'lucide-react';
 import { toast } from 'sonner';
-import { parseApiError, isNotFoundError } from '../../../../utils/errorParser';
-import { validateField } from '../../../../utils/validation';
-import { getDocVersion, isVersionConflict, notifyVersionConflict } from '../../../../utils/docVersion';
-import { normalizeAudit } from '../../../../utils/audit';
 import { describeCron } from '../../utils/cronExpression';
-import { useUnsavedChanges } from '../../../../hooks/useUnsavedChanges';
-import { useI18n } from '../../../../hooks/useI18n';
-import { useAuth } from '../../../../context/AuthContext';
-import type { CronJob, CronJobType, CronJobWriteInput } from '../../../../types';
-import type { TKey } from '../../../../i18n/types';
 
 const JOB_TYPES: CronJobType[] = [
   'report',

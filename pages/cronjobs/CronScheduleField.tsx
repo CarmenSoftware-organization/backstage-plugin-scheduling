@@ -1,15 +1,15 @@
 import { useMemo } from 'react';
-import { Input } from '../../../../components/ui/input';
-import { Label } from '../../../../components/ui/label';
 import {
+  Input,
+  Label,
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from '../../../../components/ui/select';
-import { cn } from '../../../../lib/utils';
-import { useI18n } from '../../../../hooks/useI18n';
+} from '@carmen/backstage-plugin-sdk/ui';
+import { useI18n } from '@carmen/backstage-plugin-sdk/hooks';
+import { cn } from '@carmen/backstage-plugin-sdk/utils';
 import { describeCron, nextRuns } from '../../utils/cronExpression';
 import {
   buildCron,
